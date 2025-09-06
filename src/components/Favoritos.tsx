@@ -1,0 +1,1 @@
+export default function Favoritos(){ return (<div className="container"><h1>Favoritos</h1><p>Página em construção.</p></div>) }

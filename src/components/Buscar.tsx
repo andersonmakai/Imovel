@@ -1,0 +1,1 @@
+export default function Buscar(){ return (<div className="container"><h1>Buscar</h1><p>Página em construção.</p></div>) }

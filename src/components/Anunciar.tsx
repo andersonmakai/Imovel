@@ -1,0 +1,1 @@
+export default function Anunciar(){ return (<div className="container"><h1>Anunciar</h1><p>Página em construção.</p></div>) }

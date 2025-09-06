@@ -1,0 +1,1 @@
+export default function Conta(){ return (<div className="container"><h1>Conta</h1><p>Página em construção.</p></div>) }
